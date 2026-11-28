@@ -90,7 +90,7 @@ a {
     /* background-color: black; */
 }
 
-.linkDiv.analytics{
+.linkDiv.dogtimeline{
     /* position: relative; */
     /* font-size: 5rem; */
     top: 80%; 
@@ -112,7 +112,7 @@ a {
     right: 10%;
 }
 
-.linkDiv.webmidiaudiosync{
+.linkDiv.earthquakes{
     /* position: absolute; */
     /* font-size: 5rem; */
     top: 20%; 
