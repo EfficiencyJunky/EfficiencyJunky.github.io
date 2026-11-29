@@ -108,7 +108,7 @@ a {
 .linkDiv.silverspoon360{
     /* position: absolute; */
     /* font-size: 5rem; */
-    top: 10%; 
+    top: 70%; 
     right: 10%;
 }
 
@@ -125,4 +125,11 @@ a {
     /* font-size: 5rem; */
     top: 5%; 
     left: 10%;
+}
+
+.linkDiv.eccentricbillionaires{
+    /* position: absolute; */
+    /* font-size: 5rem; */
+    top: 10%; 
+    right: 10%;
 }

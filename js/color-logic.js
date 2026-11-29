@@ -27,7 +27,15 @@ elementObjs.push(documentBodyObj);
 // the defaultLumVal, and the low/high Values for revealing the linkDiv
 // everytime we add a new linkDiv, the distance along the slider that is
 // dedicated to revealing each linkDiv will get smaller
-linkDivs.forEach( (linkDiv, i) => {
+// shuffle the order (Fisher-Yates) so the links are revealed in a different order on every page load.
+// this only changes which slice of the slider reveals which link, not where each link sits on screen
+const shuffledLinkDivs = Array.from(linkDivs);
+for (let i = shuffledLinkDivs.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffledLinkDivs[i], shuffledLinkDivs[j]] = [shuffledLinkDivs[j], shuffledLinkDivs[i]];
+}
+
+shuffledLinkDivs.forEach( (linkDiv, i) => {
     let linkDivObj = {
         "element": linkDiv.querySelector("a"),
         "lum": defaultLumVal,
